@@ -1,0 +1,22 @@
+.header-two {
+  display: flex;
+  justify-content: flex-start;
+  align-items: start;
+  padding: 15px 0 15px 0;
+  border-bottom: 1px solid #ededef;
+}
+
+.header-two__img {
+  width: 60px;
+  height: 60px;
+  padding: 0 15px 0 8px;
+}
+
+.header-two__desc {
+  padding-top: 5px;
+}
+
+.header-two__desc-price {
+  font-weight: bold;
+  padding-top: 5px;
+}

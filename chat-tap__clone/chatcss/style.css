@@ -1,0 +1,97 @@
+@import "header1.css";
+@import "header2.css";
+@import "footer.css";
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 12px;
+}
+
+.chatbox-me {
+  display: flex;
+  justify-content: flex-end;
+  margin-left: auto;
+  gap: 5px;
+}
+
+.chatbox-me__time {
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.5);
+  margin-top: auto;
+}
+
+.chatbox-me__text {
+  width: 310px;
+  height: 60px;
+  color: white;
+  font-size: 20px;
+  background-color: orange;
+  padding: 10px 15px 10px 15px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-top-left-radius: 20px;
+}
+
+.chatbox-two {
+  display: flex;
+  justify-content: flex-start;
+  margin-right: auto;
+  gap: 5px;
+}
+
+.chatbox-two__img {
+  width: 50px;
+  height: 50px;
+}
+
+.chatbox-two__text {
+  font-size: 20px;
+  width: 190px;
+  height: 30px;
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 10px 15px 10px 15px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.chatbox-two__time {
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.5);
+  margin-top: auto;
+}
+
+.schedule {
+  width: 95%;
+  height: 70px;
+  display: flex;
+  justify-content: start;
+  padding-top: 20px;
+  padding-left: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  margin: auto;
+}
+
+.schedule-img {
+  width: 20px;
+  height: 20px;
+  padding: 2px;
+  background-color: gray;
+  border-radius: 50%;
+}
+
+.schedule-text {
+  padding-left: 10px;
+}
+
+.schedule-text__date {
+  font-weight: bold;
+  padding-bottom: 6px;
+}
+
+.exp {
+  margin: auto;
+  color: rgba(0, 0, 0, 0.5);
+}
